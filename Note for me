@@ -1,0 +1,20 @@
+                NOTE FOR ME
+                
+  in a fresh os otherwise shit will happen and you will waste 45 hours :)
+  -->         nix run home-manager/release-25.05 -- init --switch
+  
+  
+  if ZSH have suspended a fucking pkg just do 
+
+-->  kill -KILL %1 (when package are suspended by zsh for no fucking reason)
+
+
+**GIT**
+
+--> If you want to add something : git * or git add <somerandomfile.idk>
+
+--> If you want to commit do : git commit -m "just adding a comment right there"
+
+--> If you want to push do : git  push github main
+
+

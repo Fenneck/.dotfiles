@@ -1,9 +1,0 @@
-                NOTE FOR ME
-                
-  in a fresh os otherwise shit will happen and you will waste 45 hours :)
-  -->         nix run home-manager/release-25.05 -- init --switch
-  
-  
-  if ZSH have suspended a fucking pkg just do 
-
--->  kill -KILL %1

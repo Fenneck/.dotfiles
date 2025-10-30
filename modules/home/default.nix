@@ -13,7 +13,7 @@
     # ./swaync
     ./vscodium
     ./zsh
-    #  ./bat.nix
+    ./bat.nix
     ./browser.nix
     ./btop.nix
     ./discord.nix
