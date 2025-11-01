@@ -53,14 +53,14 @@
     };
 
     decoration = {
-      rounding = 0;
+      rounding = 15;
       # active_opacity = 0.90;
       # inactive_opacity = 0.90;
       # fullscreen_opacity = 1.0;
 
       blur = {
         enabled = true;
-        size = 3;
+        size = 2;
         passes = 2;
         brightness = 1;
         contrast = 1.4;

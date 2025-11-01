@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, lib, ... }:
 {
   fonts.fontconfig.enable = true;
   home.packages = with pkgs; [
@@ -14,19 +14,19 @@
   gtk = {
     enable = true;
     font = {
-      name = "Paper Mono";
-      size = 6;
+      name = "CaskaydiaCove";
+      size = 12;
     };
     theme = {
-      name = "Colloid-Green-Dark-Gruvbox";
-      package = pkgs.colloid-gtk-theme.override {
+      name = "Tokyonight-Dark-Storm";
+      package = pkgs.tokyonight-gtk-theme.override {
         colorVariants = [ "dark" ];
-        themeVariants = [ "green" ];
-        tweaks = [
-          "gruvbox"
-          "rimless"
+        tweakVariants = [
+          "storm"
+          "outline"
           "float"
         ];
+        iconVariants = [ "Dark" ];
       };
     };
 

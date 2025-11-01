@@ -12,3 +12,4 @@ fi
 
 # Set wallpaper
 swww img -t none ~/Pictures/wallpapers/wallpaper &
+r
