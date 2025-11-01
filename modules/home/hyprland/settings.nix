@@ -53,7 +53,7 @@
     };
 
     decoration = {
-      rounding = 15;
+      rounding = 9;
       # active_opacity = 0.90;
       # inactive_opacity = 0.90;
       # fullscreen_opacity = 1.0;
