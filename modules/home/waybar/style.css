@@ -80,6 +80,7 @@
 tooltip label {
 	font-weight: normal;
 	background-color: @temperature;
+		 
 }
 
  
