@@ -79,6 +79,7 @@
 #window label,
 tooltip label {
 	font-weight: normal;
+	background-color: @temperature;
 }
 
  
@@ -421,6 +422,7 @@ tooltip label {
 
 #tooltip>box {
 	padding: 0 6px;
+	background-color: @main-bg;
 }
 
 
