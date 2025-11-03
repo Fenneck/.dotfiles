@@ -22,11 +22,11 @@
     ./gnome.nix
     ./gtk.nix
     ./kitty.nix
-    ./ly.nix
     ./nemo.nix
     ./waypaper.nix
     ./xdg-mimes.nix
     ./yazi.nix
+
   ];
 
   /*

@@ -11,6 +11,8 @@
     ./system.nix
     ./user.nix
     ./wayland.nix
+    ../home/ly.nix
+
   ];
 }
 
