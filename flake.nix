@@ -22,7 +22,7 @@
 
     superfile.url = "github:yorukot/superfile";
     # vicinae.url = "github:vicinaehq/vicinae";
-   # zen-browser.url = "github:0xc000022070/zen-browser-flake/beta";
+    # zen-browser.url = "github:0xc000022070/zen-browser-flake/beta";
   };
 
   outputs =
@@ -44,8 +44,16 @@
           specialArgs = {
             host = "fenneck";
             inherit self inputs username;
+          };
         };
-     };
-  };
-};
+      };
+      laptop = nixpkgs.lib.nixosSystem {
+        inherit system;
+        modules = [ ./hosts/laptop ];
+        specialArgs = {
+          host = "laptop";
+          inherit self inputs username;
+        };
+      };
+    };
 }
