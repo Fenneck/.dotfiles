@@ -1,30 +1,26 @@
-#!/usr/bin/env bash
-# useradd1.sh - A simple shell script to display the form dialog on screen
-# set field names i.e. shell variables
-shell=""
-groups=""
-user=""
-home=""
+#!/usr/bin/env  zsh
+# Colors for output
+RED='\033[0;31m'
+GREEN='\033[0;32m'
+BLUE='\033[0;34m'
+YELLOW='\033[0;33m'
+NC='\033[0m' # No Color
 
-# open fd
-exec 3>&1
+echo -e "${GREEN}┌──────────────────────────────────────┐"
+echo -e "${GREEN}│                                      │"
+echo -e "${GREEN}│  This repo was heavily referenced    │"
+echo -e "${GREEN}│                                      │"
+echo -e "${GREEN}│  BY https://github.com/Frost-Phoenix │"
+echo -e "${GREEN}│                                      │"
+echo -e "${GREEN}│     https://github.com/Sly-Harvey    │"
+echo -e "${GREEN}│                                      │"
+echo -e "${GREEN}│     https://github.com/yutkat        │"
+echo -e "${GREEN}│                                      │"
+echo -e "${GREEN}└──────────────────────────────────────┘"
 
-# Store data to $VALUES variable
-VALUES=$(dialog --ok-label "Submit" \
-	  --backtitle "Linux User Managment" \
-	  --title "Useradd" \
-	  --form "Create a new user" \
-15 50 0 \
-	"Username:" 1 1	"$user" 	1 10 10 0 \
-	"Shell:"    2 1	"$shell"  	2 10 15 0 \
-	"Group:"    3 1	"$groups"  	3 10 8 0 \
-	"HOME:"     4 1	"$home" 	4 10 40 0 \
-2>&1 1>&3)
-
-# close fd
-exec 3>&-
-
-# display values just entered
-echo "$VALUES"
-
-
+if [[ "$(grep -i nixos </etc/os-release)" ]]; then
+	echo "This installation script only works on NixOS! Download an iso at https://nixos.org/download/"
+	echo "You can either use this script in the live environment or booted into a system."
+	exit 1
+fi
+\

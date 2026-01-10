@@ -1,4 +1,5 @@
 {
+  #This repo was hugely inspiring by https://github.com/Frost-Phoenix.
   description = "This thing will going to explose  in any moment.";
 
   inputs = {
