@@ -1,6 +1,6 @@
 {
-  #This repo was hugely inspiring by https://github.com/Frost-Phoenix.
-  description = "This thing will going to explose  in any moment.";
+ 
+  description = " This config could explod at any moment.";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
@@ -29,31 +29,43 @@
   outputs =
     { nixpkgs, self, ... }@inputs:
     let
-      username = "fenneck";
+      username = "Fenneck";
       system = "x86_64-linux";
+      host = "default";
+      
       pkgs = import nixpkgs {
         inherit system;
         config.allowUnfree = true;
       };
-      lib = nixpkgs.lib;
-    in
-    {
+   in {
       nixosConfigurations = {
-        fenneck = nixpkgs.lib.nixosSystem {
-          inherit system;
-          modules = [ ./hosts/fenneck ];
-          specialArgs = {
-            host = "fenneck";
-            inherit self inputs username;
+        "${host}" = nixpkgs.lib.nixosSystem rec {
+           specialArgs = {
+            inherit system inputs username host;
           };
-        };
-      };
-      laptop = nixpkgs.lib.nixosSystem {
-        inherit system;
-        modules = [ ./hosts/laptop ];
-        specialArgs = {
-          host = "laptop";
-          inherit self inputs username;
+          modules = [
+            ./hosts/${host}/default.nix
+            inputs.home-manager.nixosModules.home-manager
+            {
+              home-manager.useGlobalPkgs = true;
+              home-manager.useUserPackages = true;
+              home-manager.backupFileExternsion = "hm-bak";
+
+              #Give HM flake inputs
+              home-manager.extraSpecialsArgs = {inherit inputs system username host;};
+
+              home-manager.users.${username} = {
+                  home.username = username;
+                  home.homeDirectory = "/home/${username}";
+                  home.stateVersion = "24.11";
+
+                  imports = [
+                    ./hosts/${host}/default.nix
+                    ./modules/home/default.nix
+                  ];
+                };
+            }
+          ];
         };
       };
     };

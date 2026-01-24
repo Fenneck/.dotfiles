@@ -1,4 +1,5 @@
 { pkgs, ... }:
+#OpenGl
 {
   hardware = {
     graphics = {

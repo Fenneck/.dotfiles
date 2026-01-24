@@ -5,6 +5,11 @@
   programs.git = {
     enable = true;
     userName = "Fenneck";
-    userEmail = "lafondjulien@hotmail.com";
+    userEmail = "missfenneck@hotmail.com";
+     extraConfig = {
+      init.defaultBranch = "main";
+      safe.directory = "/etc/nixos";
+      safe.directory = "/home/yourusername/.dotfiles";
+    };
   };
 }

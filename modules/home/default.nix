@@ -27,6 +27,8 @@
     ./xdg-mimes.nix
     ./yazi.nix
 
+    ./ly.nix
+
   ];
 
   /*
