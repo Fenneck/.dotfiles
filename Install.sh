@@ -100,7 +100,7 @@ sed -i 's/username\s*=\s*"\([^"]*\)"/username = "'"$installusername"'"/' ./flake
 info "Generating The Hardware Configuration"
 attempts=0
 max_attempts=3
-hardware_file="./hosts/$hostName/hardware.nix"
+hardware_file="./hosts/$hostName/hardware-configuration.nix"
 
 while [ $attempts -lt $max_attempts ]; do
     sudo nixos-generate-config --show-hardware-config >"$hardware_file" 2>/dev/null

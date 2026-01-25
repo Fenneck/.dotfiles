@@ -6,8 +6,12 @@
     enable = true;
     userName = "Fenneck";
     userEmail = "missfenneck@hotmail.com";
+    
+    settings = {
+       merge.conflictStyle = "diff3";
+        init.defaultBranch = "main";
+    }
      extraConfig = {
-      init.defaultBranch = "main";
       safe.directory = "/etc/nixos";
       safe.directory = "/home/yourusername/.dotfiles";
     };
