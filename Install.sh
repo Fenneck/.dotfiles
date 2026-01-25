@@ -124,6 +124,11 @@ done
 sed -i -E '0,/(^\s*host\s*=\s*")([^"]*)(";)/s//\1'"$hostName"'\3/' ./flake.nix
 
 
+echo "-----"
+git config --global user.name "Fenneck"
+git config --global user.email "missfenneck@hotmail.com"
+git add .
+
 # Verify
 echo "$OK Hostname updated in flake.nix:"
 grep -E "^[[:space:]]*host[[:space:]]*=" ./flake.nix | head -1 || true
@@ -132,8 +137,9 @@ grep -E "^[[:space:]]*host[[:space:]]*=" ./flake.nix | head -1 || true
 NIX_CONFIG="experimental-features = nix-command flakes"
 
 
+
 #sudo nix flake update
-sudo nixos-rebuild switch --flake .#"${hostName} --show-trace" 
+sudo nixos-rebuild switch --flake .#"${hostName}" 
 
 
 # Prompt user to reboot
