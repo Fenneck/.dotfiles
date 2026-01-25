@@ -56,7 +56,7 @@
              # home-manager.backupFileExternsion = "hm-bak"; Issue with it 
 
              # Give HM flake inputs
-             # home-manager.extraSpecialsArgs = {inherit inputs system username host;}; Issue with it
+         home-manager.extraSpecialsArgs = {inherit inputs system username host;};  
 
               home-manager.users.${username} = {
                   home.username = username;
@@ -64,7 +64,7 @@
                   home.stateVersion = "24.11";
 
                   imports = [
-                    ./hosts/${host}/default.nix
+                    #./hosts/${host}/default.nix
                     ./modules/home/default.nix
                   ];
                 };
