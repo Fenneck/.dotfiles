@@ -1,8 +1,8 @@
 { inputs, pkgs, ... }:
 {
-  imports = [
-    inputs.nix-index-database.homeModules.nix-index
-  ];
+  # imports = [
+  #  inputs.nix-index-database.homeModules.nix-index
+  # ];
 
   programs = {
     nix-index = {
@@ -11,7 +11,7 @@
       enableZshIntegration = false;
     };
 
-    nix-index-database.comma.enable = true;
+   # nix-index-database.comma.enable = true;
   };
 
   home.packages = with pkgs; [

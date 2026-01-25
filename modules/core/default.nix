@@ -1,7 +1,7 @@
 { ... }:
 {
   imports = [
-   # ./bootloader.nix Temp ?
+    ./bootloader.nix 
     ./hardware.nix
     ./xserver.nix
     ./network.nix
