@@ -49,10 +49,10 @@
             {
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
-              home-manager.backupFileExternsion = "hm-bak";
+             # home-manager.backupFileExternsion = "hm-bak"; Issue with it 
 
-              #Give HM flake inputs
-              home-manager.extraSpecialsArgs = {inherit inputs system username host;};
+             # Give HM flake inputs
+             # home-manager.extraSpecialsArgs = {inherit inputs system username host;}; Issue with it
 
               home-manager.users.${username} = {
                   home.username = username;

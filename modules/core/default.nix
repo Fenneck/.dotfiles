@@ -1,15 +1,15 @@
 { ... }:
 {
   imports = [
-    ./bootloader.nix
+   # ./bootloader.nix Temp ?
     ./hardware.nix
     ./xserver.nix
     ./network.nix
-    #./nh.nix
+  # ./nh.nix
     ./pipewire.nix
     ./program.nix
     ./system.nix
-    ./user.nix
+  # ./user.nix
     ./wayland.nix
   # ../home/ly.nix Why is here ??
     
