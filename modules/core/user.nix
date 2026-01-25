@@ -1,10 +1,10 @@
 {
   pkgs,
-  inputs,
   username,
   host,
   ...
 }: 
+
 {
   # This part should be rewrited because Fenneck is clearly not the way
   # the dotfile should be, if I decided to call my host BillClinton
@@ -14,12 +14,9 @@
   home-manager = {
     useUserPackages = true;
     useGlobalPkgs = true;
-   v
-  
- 
     };
-    backupFileExtension = "hm-backup";
-  };
+    # backupFileExtension = "hm-backup";
+  
 
   users.users.${username} = {
     isNormalUser = true;
@@ -31,4 +28,4 @@
     shell = pkgs.zsh;
   };
   nix.settings.allowed-users = [ "${username}" ];
-}
+} 

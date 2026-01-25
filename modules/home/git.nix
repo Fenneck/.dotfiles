@@ -10,10 +10,6 @@
     settings = {
        merge.conflictStyle = "diff3";
         init.defaultBranch = "main";
-    }
-     extraConfig = {
-      safe.directory = "/etc/nixos";
-      safe.directory = "/home/yourusername/.dotfiles";
     };
   };
 }

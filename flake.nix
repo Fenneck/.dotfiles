@@ -29,9 +29,9 @@
   outputs =
     { nixpkgs, self, ... }@inputs:
     let
-      username = "Fenneck";
+      username = "fenneck";
       system = "x86_64-linux";
-      host = "default";
+      host = "Fenneck";
       
       pkgs = import nixpkgs {
         inherit system;
@@ -41,10 +41,14 @@
       nixosConfigurations = {
         "${host}" = nixpkgs.lib.nixosSystem rec {
            specialArgs = {
-            inherit system inputs username host;
+          inherit system;
+          inherit inputs;
+          inherit username;
+          inherit host;
           };
           modules = [
             ./hosts/${host}/default.nix
+            ./modules/core/bootloader.nix
             inputs.home-manager.nixosModules.home-manager
             {
               home-manager.useGlobalPkgs = true;

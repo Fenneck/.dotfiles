@@ -1,4 +1,4 @@
 {pkgs,host,...} 
 {
- vm.guest-services.enable = false;
+ vm.guest-services.enable = true;
 }
