@@ -31,7 +31,7 @@
   let
       username = "fenneck";
       system = "x86_64-linux";
-      host = "NotFenneck";
+      host = "Fenneck";
       
       pkgs = import nixpkgs {
         inherit system;
@@ -47,8 +47,9 @@
           inherit host;
           };
           modules = [
-            ./hosts/${host}/default.nix
-            ./modules/core/program.nix
+           ./hosts/${host}/default.nix
+          
+            ./modules/core/program.nix 
             ./modules/home/ly.nix #Note ly.nix need to be in user level to being able to compile.
           
             inputs.home-manager.nixosModules.home-manager
