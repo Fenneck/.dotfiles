@@ -14,7 +14,9 @@
          initrd.kernelModules = [];
     
       loader.systemd-boot.enable = true;
+       loader.efi.efiSysMountPoint = "/boot";  #temnp for vmware maybe
       loader.efi.canTouchEfiVariables = true;
+     
       loader.timeout = 5;
    
 
