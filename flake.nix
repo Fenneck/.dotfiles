@@ -29,7 +29,7 @@
 
   outputs = inputs @ { nixpkgs, self, alejandra, ... }:
   let
-      username = "fenneck";
+      username = "nixos";
       system = "x86_64-linux";
       host = "Fenneck";
       
