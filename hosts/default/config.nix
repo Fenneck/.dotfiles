@@ -1,25 +1,31 @@
-{ pkgs, username, ...}: 
+{ pkgs,username, ...}: 
 
 {
   users = {
-  users.${username} = {
-  homeMode = "755";
+  mutableUsers = true;
+  users."${username}" = {
     isNormalUser = true;
     description = "${username}";
     extraGroups = [
       "networkmanager"
       "wheel"
     ];
-   defaultUserShell = pkgs.zsh;
+   };
+    defaultUserShell = pkgs.zsh;
   };
- nix = {
- settings = {
- auto-optimise-store = true;
- allowed-users = [ "${username}" ];
-    experimental-features = [
-        "nix-command"
-        "flakes"
-      ];
-  };
- };
-} 
+
+  environment.shells = with pkgs; [zsh];
+  environment.systemPackages = with pkgs; [lsd fzf git];
+  programs = {
+    zsh = {
+      ohMyZsh = {
+        enable = true;
+        theme = "agnoster";
+        plugins = ["git"];
+      };
+      autosuggestions.enable = true;
+      syntaxHighlighting.enable = true;
+     };
+   };
+
+}
