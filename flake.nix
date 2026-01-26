@@ -29,9 +29,9 @@
 
   outputs = inputs @ { nixpkgs, self, alejandra, ... }:
   let
-      username = "nixos";
+      username = "jerma";
       system = "x86_64-linux";
-      host = "Fenneck";
+      host = "default";
       
       pkgs = import nixpkgs {
         inherit system;
