@@ -1,4 +1,4 @@
-{ config, ... }:
+{ ... }:
 {
   imports = [
     ./ghostty
@@ -26,8 +26,6 @@
     ./waypaper.nix
     ./xdg-mimes.nix
     ./yazi.nix
-
-    ./ly.nix
 
   ];
 

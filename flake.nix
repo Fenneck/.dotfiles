@@ -3,11 +3,12 @@
   description = " This config could explod at any moment.";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.11";
     nur.url = "github:nix-community/NUR";
-
+    alejandra.url = "github:kamadorueda/alejandra";
+    
     home-manager = {
-      url = "github:nix-community/home-manager";
+      url = "github:nix-community/home-manager/release-25.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -26,12 +27,11 @@
     # zen-browser.url = "github:0xc000022070/zen-browser-flake/beta";
   };
 
-  outputs =
-    { nixpkgs, self, ... }@inputs:
-    let
+  outputs = inputs @ { nixpkgs, self, alejandra, ... }:
+  let
       username = "fenneck";
       system = "x86_64-linux";
-      host = "Fenneck";
+      host = "NotFenneck";
       
       pkgs = import nixpkgs {
         inherit system;
@@ -48,7 +48,9 @@
           };
           modules = [
             ./hosts/${host}/default.nix
-            ./modules/core/bootloader.nix
+            ./modules/core/program.nix
+            ./modules/home/ly.nix #Note ly.nix need to be in user level to being able to compile.
+          
             inputs.home-manager.nixosModules.home-manager
             {
               home-manager.useGlobalPkgs = true;
@@ -56,15 +58,14 @@
              # home-manager.backupFileExternsion = "hm-bak"; Issue with it 
 
              # Give HM flake inputs
-         home-manager.extraSpecialsArgs = {inherit inputs system username host;};  
+             home-manager.extraSpecialArgs = {inherit inputs system username host ;};  
 
-              home-manager.users.${username} = {
+              home-manager.users.${username} =  {lib, ...}: {
                   home.username = username;
-                  home.homeDirectory = "/home/${username}";
-                  home.stateVersion = "24.11";
+                  home.homeDirectory = lib.mkForce "/home/${username}";
+                  home.stateVersion = "25.05";
 
                   imports = [
-                    #./hosts/${host}/default.nix
                     ./modules/home/default.nix
                   ];
                 };
@@ -72,5 +73,7 @@
           ];
         };
       };
+    # Code formatter
+    formatter.x86_64-linux = alejandra.defaultPackage.x86_64-linux;
     };
 }
