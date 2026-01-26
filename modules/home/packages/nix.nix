@@ -1,8 +1,8 @@
 { inputs, pkgs, ... }:
 {
-  # imports = [
-  #  inputs.nix-index-database.homeModules.nix-index
-  # ];
+   imports = [
+   inputs.nix-index-database.homeModules.nix-index
+   ];
 
   programs = {
     nix-index = {

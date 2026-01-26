@@ -9,6 +9,7 @@
     ]
   );
 
+ 
   dconf.settings = {
     "org/gnome/TextEditor" = {
       custom-font = "Maple Mono 15";

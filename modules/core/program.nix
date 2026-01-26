@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, inputs, host , ... }:
 {
   programs = {
     dconf.enable = true;

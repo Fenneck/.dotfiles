@@ -1,8 +1,9 @@
 { pkgs, ... }:
 {
   home.packages = with pkgs; [ nemo ];
+  
 
-  dconf.settings = {
+   dconf.settings = {
     "org/nemo/preferences" = {
       always-use-browser = true;
       # click-double-parent-folder = true;
