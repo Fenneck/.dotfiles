@@ -5,7 +5,7 @@
   ...
 }: {
 
- services.greetd.enable = lib.mkDefault false;
+services.greetd.enable = lib.mkDefault false;
 
  services.displayManager.ly = {
     enable = true;

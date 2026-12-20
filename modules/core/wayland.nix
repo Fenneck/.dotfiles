@@ -1,7 +1,8 @@
 { pkgs, ... }:
 {
-  programs.hyprland = {
-    enable = true;
+  programs = {
+    hyprland.enable = true; 
+    niri.enable = true; 
   };
 
   xdg.portal = {

@@ -2,7 +2,7 @@
 {
   imports = [
     ./ghostty
-    ./hyprland
+    ./window-managers
     ./nix-search
     ./waybar
     ./p10k

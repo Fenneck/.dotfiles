@@ -3,12 +3,12 @@
   description = " This config could explod at any moment.";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.11";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     nur.url = "github:nix-community/NUR";
     alejandra.url = "github:kamadorueda/alejandra";
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
     home-manager = {
-      url = "github:nix-community/home-manager/release-25.11";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -64,13 +64,15 @@
              home-manager.extraSpecialArgs = {inherit inputs system username host ;};  
 
               home-manager.users.${username} =  {lib, ...}: {
+                
                   home.username = username;
                   home.homeDirectory = lib.mkForce "/home/${username}";
-                  home.stateVersion = "25.05";
-
+                  home.stateVersion = "26.11";
+                 
                   imports = [
                     ./modules/home/default.nix
                   ];
+                   
                 };
             }
           ];
