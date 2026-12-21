@@ -7,6 +7,7 @@
     nur.url = "github:nix-community/NUR";
     alejandra.url = "github:kamadorueda/alejandra";
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
+    pengvin.url = "git+https://iris.radicle.network/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b";   
     home-manager = {
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -49,30 +50,28 @@
           modules = [
             {nixpkgs.overlays = [ inputs.nix-cachyos-kernel.overlays.pinned ];}
             
-           ./hosts/${host}/default.nix
-          
+            ./hosts/${host}/default.nix
             ./modules/core/program.nix 
             ./modules/home/ly.nix #Note ly.nix need to be in user level to being able to compile.
+            ./hosts/default/pengin.nix
           
             inputs.home-manager.nixosModules.home-manager
             {
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
-             home-manager.backupFileExtension = "hm-bak"; 
+              home-manager.backupFileExtension = "hm-bak"; 
 
-             # Give HM flake inputs
-             home-manager.extraSpecialArgs = {inherit inputs system username host ;};  
+              # Give HM flake inputs
+              home-manager.extraSpecialArgs = {inherit inputs system username host ;};  
 
               home-manager.users.${username} =  {lib, ...}: {
                 
                   home.username = username;
                   home.homeDirectory = lib.mkForce "/home/${username}";
                   home.stateVersion = "26.11";
-                 
                   imports = [
                     ./modules/home/default.nix
                   ];
-                   
                 };
             }
           ];

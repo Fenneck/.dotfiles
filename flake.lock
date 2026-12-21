@@ -315,6 +315,22 @@
     },
     "nixpkgs_5": {
       "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_6": {
+      "locked": {
         "lastModified": 1773282481,
         "narHash": "sha256-b/GV2ysM8mKHhinse2wz+uP37epUrSE+sAKXy/xvBY4=",
         "owner": "nixos",
@@ -365,6 +381,25 @@
         "type": "github"
       }
     },
+    "pengvin": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_5",
+        "rust-overlay": "rust-overlay"
+      },
+      "locked": {
+        "lastModified": 1797653824,
+        "narHash": "sha256-+ActWcf2rV1nOIIDdbHGiRLF94sw0rfBeuM0vv3Jc4s=",
+        "ref": "refs/heads/main",
+        "rev": "bd66bedcb0c35edd55cee7e90a3a0a9e207dce47",
+        "revCount": 25,
+        "type": "git",
+        "url": "https://iris.radicle.network/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://iris.radicle.network/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b"
+      }
+    },
     "root": {
       "inputs": {
         "alejandra": "alejandra",
@@ -374,6 +409,7 @@
         "nixpkgs": "nixpkgs_3",
         "nur": "nur",
         "paper-mono": "paper-mono",
+        "pengvin": "pengvin",
         "superfile": "superfile"
       }
     },
@@ -394,12 +430,33 @@
         "type": "github"
       }
     },
+    "rust-overlay": {
+      "inputs": {
+        "nixpkgs": [
+          "pengvin",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797093872,
+        "narHash": "sha256-qGbmxE1eJOYSeCiJwKjpc6Szh4Fn/G4E13Gd55hGqew=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "4e81a34ecf6f8bb19dd28a404b2682af0ae7f6f3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
     "superfile": {
       "inputs": {
         "flake-compat": "flake-compat_2",
         "flake-utils": "flake-utils",
         "gomod2nix": "gomod2nix",
-        "nixpkgs": "nixpkgs_5"
+        "nixpkgs": "nixpkgs_6"
       },
       "locked": {
         "lastModified": 1796263978,
