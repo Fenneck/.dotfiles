@@ -60,6 +60,7 @@
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
               home-manager.backupFileExtension = "hm-bak"; 
+              home-manager.overwriteBackup = true;
 
               # Give HM flake inputs
               home-manager.extraSpecialArgs = {inherit inputs system username host ;};  

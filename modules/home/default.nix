@@ -26,6 +26,7 @@
     ./waypaper.nix
     ./xdg-mimes.nix
     ./yazi.nix
+    ./fluxer.nix
 
   ];
 
