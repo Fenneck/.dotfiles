@@ -5,6 +5,5 @@
     ./config.nix
     ./../../modules/core/default.nix
 
-    ./pengin.nix
   ];
 }

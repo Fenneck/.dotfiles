@@ -28,6 +28,7 @@
     ./yazi.nix
     ./fluxer.nix
 
+    ./pengin.nix
   ];
 
   /*
