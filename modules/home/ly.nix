@@ -1,9 +1,4 @@
-{
-  config,
-  lib,
-  pkgs,
-  ...
-}: {
+{config,lib,pkgs,...}: {
 
 services.greetd.enable = lib.mkDefault false;
 

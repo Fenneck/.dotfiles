@@ -8,6 +8,13 @@
     alejandra.url = "github:kamadorueda/alejandra";
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
     pengvin.url = "git+https://iris.radicle.network/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b";   
+
+
+    inir = {
+      url                    = "github:snowarch/inir";
+      inputs.nixpkgs.follows = "nixpkgs";
+    }; 
+
     home-manager = {
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -22,7 +29,10 @@
       url = "github:paper-design/paper-mono/main";
       flake = false;
     };
-
+/*    caelestia-shell = {
+      url = "github:caelestia-dots/shell";
+      inputs.nixpkgs.follows = "nixpkgs";
+    }; */
     superfile.url = "github:yorukot/superfile";
     # vicinae.url = "github:vicinaehq/vicinae";
     # zen-browser.url = "github:0xc000022070/zen-browser-flake/beta";
@@ -53,9 +63,11 @@
             ./hosts/${host}/default.nix
             ./modules/core/program.nix 
             ./modules/home/ly.nix #Note ly.nix need to be in user level to being able to compile.
-            ./hosts/default/pengin.nix
-          
+            ./modules/home/iNiR.nix
             inputs.home-manager.nixosModules.home-manager
+            inputs.inir.nixosModules.default
+
+
             {
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;

@@ -1,24 +1,25 @@
 { pkgs, inputs, ... }:
 
-
-#This is a prime example when a application have not a nix pkgs. But still want a way to get the launcher item
+# This is a prime example of an application that isn't in nixpkgs,
+# but still needs a desktop launcher.
 let
-  pengvin = inputs.pengvin.packages.${pkgs.system}.default;
+  pengvin = inputs.pengvin.packages.${pkgs.stdenv.hostPlatform.system}.default;
 
   pengvinLauncher = pkgs.makeDesktopItem {
     name = "pengvin";
     desktopName = "PengVIn";
-    comment = "PengVIn game launcher";
+    comment = "PengVIn GTAVI";
     exec = "${pengvin}/bin/pengvin gui";
-    # Note bc im fucking dumv : outPath: access the original source files. So we can take the logo.
     icon = "${inputs.pengvin.outPath}/assets/logo-light.svg";
     terminal = false;
     categories = [ "System" ];
   };
 
-in {
-  environment.systemPackages = [
+in
+{
+  home.packages = [
     pengvin
     pengvinLauncher
   ];
+ 
 }

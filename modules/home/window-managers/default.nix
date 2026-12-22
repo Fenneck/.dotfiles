@@ -1,7 +1,7 @@
 { ... }:
 {
   imports = [
-    ./hyprland
-    ./niri
+    #./hyprland
+    #./niri
   ];
 }

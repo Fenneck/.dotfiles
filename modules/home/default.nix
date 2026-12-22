@@ -2,16 +2,16 @@
 {
   imports = [
     ./ghostty
-    ./window-managers
+   # ./window-managers
     ./nix-search
     ./waybar
-    ./p10k
+    #./p10k
     ./packages
-    ./rofi
-    ./scripts/scripts.nix
+    #./rofi
+   # ./scripts/scripts.nix
     ./superfile
     # ./swaync
-    ./vscodium
+    ./vscode
     ./zsh
     ./bat.nix
     ./browser.nix
@@ -19,16 +19,17 @@
     ./discord.nix
     ./fzf.nix
     ./git.nix
-    ./gnome.nix
-    ./gtk.nix
+  #  ./gnome.nix
+ #   ./gtk.nix
     ./kitty.nix
-    ./nemo.nix
+#    ./nemo.nix
     ./waypaper.nix
     ./xdg-mimes.nix
     ./yazi.nix
     ./fluxer.nix
-
+    #./caelestia-shell.nix
     ./pengin.nix
+ 
   ];
 
   /*

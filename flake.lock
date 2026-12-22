@@ -193,6 +193,26 @@
         "type": "github"
       }
     },
+    "inir": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797899732,
+        "narHash": "sha256-ZEG+i2m0JsYdZVm9Kl0j8cywNiTvjjVHm+31f1aF7F4=",
+        "owner": "snowarch",
+        "repo": "inir",
+        "rev": "519af99091988c91a1ccce14738ebcc2a4ed5eec",
+        "type": "github"
+      },
+      "original": {
+        "owner": "snowarch",
+        "repo": "inir",
+        "type": "github"
+      }
+    },
     "nix-cachyos-kernel": {
       "inputs": {
         "flake-compat": "flake-compat",
@@ -404,6 +424,7 @@
       "inputs": {
         "alejandra": "alejandra",
         "home-manager": "home-manager",
+        "inir": "inir",
         "nix-cachyos-kernel": "nix-cachyos-kernel",
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs_3",
