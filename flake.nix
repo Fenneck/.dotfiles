@@ -1,5 +1,5 @@
 {
- 
+
   description = " This config could explod at any moment.";
 
   inputs = {
@@ -7,7 +7,7 @@
     nur.url = "github:nix-community/NUR";
     alejandra.url = "github:kamadorueda/alejandra";
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
-    pengvin.url = "git+https://iris.radicle.network/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b";   
+   pengvin.url = "git+https://iris.radicle.network/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b";   
 
 
     inir = {
@@ -34,8 +34,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     }; */
     superfile.url = "github:yorukot/superfile";
-    # vicinae.url = "github:vicinaehq/vicinae";
-    # zen-browser.url = "github:0xc000022070/zen-browser-flake/beta";
+
   };
 
   outputs = inputs @ { nixpkgs, self, alejandra, ... }:
@@ -43,10 +42,11 @@
       username = "fenneck";
       system = "x86_64-linux";
       host = "default";
-      
+
       pkgs = import nixpkgs {
         inherit system;
         config.allowUnfree = true;
+
       };
    in {
       nixosConfigurations = {
@@ -58,8 +58,18 @@
           inherit host;
           };
           modules = [
-            {nixpkgs.overlays = [ inputs.nix-cachyos-kernel.overlays.pinned ];}
-            
+          {
+            nixpkgs.overlays = [
+              inputs.nix-cachyos-kernel.overlays.pinned
+            ];
+   
+              nixpkgs.config.permittedInsecurePackages = [
+              "radicle-node-1.10.3"
+            ];     
+       
+          }
+             
+           
             ./hosts/${host}/default.nix
             ./modules/core/program.nix 
             ./modules/home/ly.nix #Note ly.nix need to be in user level to being able to compile.
@@ -78,7 +88,7 @@
               home-manager.extraSpecialArgs = {inherit inputs system username host ;};  
 
               home-manager.users.${username} =  {lib, ...}: {
-                
+
                   home.username = username;
                   home.homeDirectory = lib.mkForce "/home/${username}";
                   home.stateVersion = "26.11";
@@ -88,9 +98,11 @@
                 };
             }
           ];
-        };
+
       };
+    };
+
     # Code formatter
     formatter.x86_64-linux = alejandra.defaultPackage.x86_64-linux;
-    };
+  };
 }

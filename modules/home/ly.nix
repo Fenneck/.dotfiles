@@ -10,3 +10,4 @@ services.greetd.enable = lib.mkDefault false;
     };
   };
 }
+ 

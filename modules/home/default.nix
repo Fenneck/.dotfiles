@@ -28,23 +28,23 @@
     ./yazi.nix
     ./fluxer.nix
     #./caelestia-shell.nix
-    ./pengin.nix
- 
+    #./pengin.nix
+    ./radicle.nix
   ];
 
-  /*
+    /*
     EXPAMPLE CAN BE MORE FLEXIBLE IN THE FUTURE          https://github.com/ryan4yin/nix-config/blob/2195a599d65847b2051edb7e1f690aa3d12a2030/home/linux/gui/base/desktop/default.nix#L47
     xdg.configFile =
-       let
-         mkSymlink = config.lib.file.mkOutOfStoreSymlink;
-         confPath = "${config.home.homeDirectory}/nix-config/home/linux/gui/base/desktop/conf";
-       in
-       {
-         "mako".source = mkSymlink "${confPath}/mako";
-         "waybar".source = mkSymlink "${confPath}/waybar";
-         "wlogout".source = mkSymlink "${confPath}/wlogout";
-         "hypr/hypridle.conf".source = mkSymlink "${confPath}/hypridle.conf";
-       };
-  */
+        let
+          mkSymlink = config.lib.file.mkOutOfStoreSymlink;
+          confPath = "${config.home.homeDirectory}/nix-config/home/linux/gui/base/desktop/conf";
+        in
+        {
+          "mako".source = mkSymlink "${confPath}/mako";
+          "waybar".source = mkSymlink "${confPath}/waybar";
+          "wlogout".source = mkSymlink "${confPath}/wlogout";
+          "hypr/hypridle.conf".source = mkSymlink "${confPath}/hypridle.conf";
+        };
+    */
 
 }
