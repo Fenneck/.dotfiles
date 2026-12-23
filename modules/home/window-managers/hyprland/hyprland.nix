@@ -11,7 +11,11 @@
     glib
     wayland
     direnv
+    
   ];
+  
+ 
+ 
   systemd.user.targets.hyprland-session.Unit.Wants = [
     "xdg-desktop-autostart.target"
   ];
@@ -19,12 +23,12 @@
     enable = true;
     package = null;
     portalPackage = null;
-
+    configType = "hyprlang";
     xwayland = {
       enable = true;
       # hidpi = true;
     };
     # enableNvidiaPatches = false;
-    systemd.enable = true;
+    systemd.enable = false;
   };
 }

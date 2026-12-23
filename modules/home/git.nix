@@ -4,12 +4,15 @@
 {
   programs.git = {
     enable = true;
-    userName = "Fenneck";
-    userEmail = "missfenneck@hotmail.com";
+
     
     settings = {
-       merge.conflictStyle = "diff3";
-        init.defaultBranch = "main";
+      user = {
+          Name = "Fenneck";
+          Email = "missfenneck@hotmail.com";
+      };
+      merge.conflictStyle = "diff3";
+      init.defaultBranch = "main";
     };
   };
 }

@@ -3,7 +3,7 @@
   boot = {
     #kernelPackages = pkgs.linuxPackages_zen 
      kernelPackages = pkgs.linuxPackages_latest; # Kernel
-     
+     #kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest;
      kernelParams = [
       "systemd.mask=systemd-vconsole-setup.service"
       "systemd.mask=dev-tpmrm0.device" # this is to mask that stupid 1.5 mins systemd bug lmao
@@ -14,11 +14,9 @@
          initrd.kernelModules = [];
     
       loader.systemd-boot.enable = true;
-       loader.efi.efiSysMountPoint = "/boot";  #temnp for vmware maybe
+      loader.efi.efiSysMountPoint = "/boot";  #temnp for vmware maybe
       loader.efi.canTouchEfiVariables = true;
-     
       loader.timeout = 5;
-   
 
 
     supportedFilesystems = [ "ntfs" ];

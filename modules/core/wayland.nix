@@ -1,9 +1,14 @@
-{ pkgs, ... }:
+{ pkgs,lib, ... }:
 {
-  programs.hyprland = {
-    enable = true;
+  programs = {
+    hyprland.enable = true; 
+    niri.enable = true; 
+    
   };
-
+ services.desktopManager.plasma6.enable = true;
+ services.displayManager.defaultSession = lib.mkForce "niri";
+ services.displayManager.sddm.enable = false;
+ 
   xdg.portal = {
     enable = true;
     xdgOpenUsePortal = true;
