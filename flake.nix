@@ -1,13 +1,13 @@
 {
 
-  description = " This config could explod at any moment.";
+  description = " This config could explode at any moment.";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     nur.url = "github:nix-community/NUR";
     alejandra.url = "github:kamadorueda/alejandra";
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
-   pengvin.url = "git+https://iris.radicle.network/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b";   
+    pengvin.url = "git+https://iris.radicle.network/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b";   
 
 
     inir = {
@@ -93,6 +93,7 @@
                   home.homeDirectory = lib.mkForce "/home/${username}";
                   home.stateVersion = "26.11";
                   imports = [
+                     
                     ./modules/home/default.nix
                   ];
                 };

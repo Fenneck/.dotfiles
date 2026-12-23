@@ -15,20 +15,20 @@
     ./zsh
     ./bat.nix
     ./browser.nix
-    ./btop.nix
+   # ./btop.nix
     ./discord.nix
     ./fzf.nix
     ./git.nix
   #  ./gnome.nix
- #   ./gtk.nix
+    ./gtk.nix
     ./kitty.nix
 #    ./nemo.nix
-    ./waypaper.nix
+  #  ./waypaper.nix
     ./xdg-mimes.nix
     ./yazi.nix
     ./fluxer.nix
     #./caelestia-shell.nix
-    #./pengin.nix
+    ./pengvin.nix
     ./radicle.nix
   ];
 
