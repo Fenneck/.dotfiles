@@ -4,7 +4,7 @@
     ./ghostty
    # ./window-managers
     ./nix-search
-    ./waybar
+  #  ./waybar
     #./p10k
     ./packages
     #./rofi

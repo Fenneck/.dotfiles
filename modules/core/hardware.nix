@@ -18,7 +18,7 @@
     wayland
     wayland-protocols
     libxkbcommon
-    xorg.libX11
+    libx11
   ];
 
 

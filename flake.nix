@@ -8,12 +8,14 @@
     alejandra.url = "github:kamadorueda/alejandra";
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
     pengvin.url = "git+https://iris.radicle.network/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b";   
-
+    
+    radicle.url = "github:radicle-dev/heartwood";
 
     inir = {
       url                    = "github:snowarch/inir";
       inputs.nixpkgs.follows = "nixpkgs";
-    }; 
+    };
+    
 
     home-manager = {
       url = "github:nix-community/home-manager/release-26.11";
@@ -29,10 +31,7 @@
       url = "github:paper-design/paper-mono/main";
       flake = false;
     };
-/*    caelestia-shell = {
-      url = "github:caelestia-dots/shell";
-      inputs.nixpkgs.follows = "nixpkgs";
-    }; */
+ 
     superfile.url = "github:yorukot/superfile";
 
   };

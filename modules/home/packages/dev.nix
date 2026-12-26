@@ -7,7 +7,7 @@
     ## formating
     shfmt
     treefmt
-    nixfmt-rfc-style
+    pkgs.nixfmt
 
     ## C / C++
     gcc

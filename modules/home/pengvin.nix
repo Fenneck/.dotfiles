@@ -10,7 +10,7 @@ let
     desktopName = "PengVIn";
     comment = "PengVIn GTAVI";
     exec = "${pengvin}/bin/pengvin gui";
-    icon = "${inputs.pengvin.outPath}/assets/logo-light.svg";
+    icon = "";
     terminal = false;
     categories = [ "Game" ];
   };

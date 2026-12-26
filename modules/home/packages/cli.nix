@@ -60,6 +60,6 @@
     xdg-utils
     micro # Terminal replace Nano.
     winetricks
-    wineWowPackages.waylandFull
+    wineWow64Packages.waylandFull
   ];
 }

@@ -1,11 +1,11 @@
 { pkgs,lib, ... }:
 {
   programs = {
-    hyprland.enable = true; 
+    hyprland.enable = false; 
     niri.enable = true; 
     
   };
- services.desktopManager.plasma6.enable = true;
+ services.desktopManager.plasma6.enable = false;
  services.displayManager.defaultSession = lib.mkForce "niri";
  services.displayManager.sddm.enable = false;
  

@@ -41,6 +41,7 @@
     };
   };
   home.pointerCursor = {
+    enable = true;
     name = "Graphite-Cursors";
     package = pkgs.graphite-cursors;
     size = 24;
