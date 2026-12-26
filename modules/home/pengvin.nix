@@ -5,21 +5,20 @@
 let
   pengvin = inputs.pengvin.packages.${pkgs.stdenv.hostPlatform.system}.default;
 
-  pengvinLauncher = pkgs.makeDesktopItem {
+in
+{
+
+  home.packages = [
+    pengvin
+  ];
+
+    xdg.desktopEntries.pengvin = {
     name = "pengvin";
-    desktopName = "PengVIn";
     comment = "PengVIn GTAVI";
     exec = "${pengvin}/bin/pengvin gui";
     icon = "";
     terminal = false;
     categories = [ "Game" ];
   };
-
-in
-{
-  home.packages = [
-    pengvin
-    pengvinLauncher
-  ];
  
 }
