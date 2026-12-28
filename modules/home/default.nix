@@ -27,7 +27,7 @@
     ./xdg-mimes.nix
     ./yazi.nix
     ./fluxer.nix
-    #./caelestia-shell.nix
+    ./Noctulia.nix
     ./pengvin.nix
     ./radicle.nix
   ];

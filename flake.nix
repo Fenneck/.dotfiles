@@ -11,10 +11,15 @@
     
     radicle.url = "github:radicle-dev/heartwood";
 
+     noctalia = {
+      url = "github:noctalia-dev/noctalia";
+      inputs.nixpkgs.follows = "nixpkgs";
+     };
+/* 
     inir = {
       url                    = "github:snowarch/inir";
       inputs.nixpkgs.follows = "nixpkgs";
-    };
+    }; */
     
 
     home-manager = {
@@ -67,17 +72,19 @@
             ];     
        
           }
-             
+
            
             ./hosts/${host}/default.nix
             ./modules/core/program.nix 
             ./modules/home/ly.nix #Note ly.nix need to be in user level to being able to compile.
-            ./modules/home/iNiR.nix
+          # ./modules/home/iNiR.nix
+          
+        #   inputs.inir.nixosModules.default
+          
+
             inputs.home-manager.nixosModules.home-manager
-            inputs.inir.nixosModules.default
-
-
             {
+
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
               home-manager.backupFileExtension = "hm-bak"; 
@@ -92,7 +99,7 @@
                   home.homeDirectory = lib.mkForce "/home/${username}";
                   home.stateVersion = "26.11";
                   imports = [
-                     
+                   
                     ./modules/home/default.nix
                   ];
                 };

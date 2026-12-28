@@ -14,7 +14,6 @@
     vulkan-tools
     vulkan-loader
     mesa
-
     wayland
     wayland-protocols
     libxkbcommon
