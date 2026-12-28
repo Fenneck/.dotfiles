@@ -1,7 +1,7 @@
 { ... }:
 {
   imports = [
-    #./hyprland.nix
+    ./hyprland.nix
     #./exec-once.nix
     #./monitors.nix
     #./settings.nix

@@ -1,18 +1,6 @@
 { pkgs, ... }:
 {
-  home.packages = with pkgs; [
-    swww
-    grimblast
-    grim
-    slurp
-    wl-clip-persist
-    cliphist
-    wf-recorder
-    glib
-    wayland
-    direnv
-    
-  ];
+ 
   
  
  
@@ -21,14 +9,9 @@
   ];
   wayland.windowManager.hyprland = {
     enable = true;
-    package = null;
-    portalPackage = null;
-    configType = "hyprlang";
-    xwayland = {
-      enable = true;
-      # hidpi = true;
-    };
-    # enableNvidiaPatches = false;
-    systemd.enable = false;
+        package = null;
+    portalPackage = null
+    
+    
   };
 }

@@ -1,8 +1,13 @@
-{ pkgs,lib, ... }:
+{ pkgs,lib,inputs, ... }:
 {
+   imports = [
+    inputs.umbriel.nixosModules.default
+  ];
+
   programs = {
     hyprland.enable = false; 
     niri.enable = true; 
+    umbriel.enable = true;
     
   };
  services.desktopManager.plasma6.enable = false;
