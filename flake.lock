@@ -484,6 +484,22 @@
         "type": "github"
       }
     },
+    "noctalia-plugins": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798418884,
+        "narHash": "sha256-GyZkDuklJnHnSgdqtuKFBdY5MaYyI9sPnY5NoExIKdU=",
+        "owner": "noctalia-dev",
+        "repo": "official-plugins",
+        "rev": "d970c00ad135fa53a81576964180883dc93db920",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "repo": "official-plugins",
+        "type": "github"
+      }
+    },
     "nur": {
       "inputs": {
         "flake-parts": "flake-parts_2",
@@ -575,6 +591,7 @@
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs_3",
         "noctalia": "noctalia",
+        "noctalia-plugins": "noctalia-plugins",
         "nur": "nur",
         "paper-mono": "paper-mono",
         "pengvin": "pengvin",

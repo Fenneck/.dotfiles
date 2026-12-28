@@ -10,11 +10,16 @@
     pengvin.url = "git+https://iris.radicle.network/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b";   
     
     radicle.url = "github:radicle-dev/heartwood";
-
+    umbriel.url = "github:noctalia-dev/umbriel/cachix";
      noctalia = {
       url = "github:noctalia-dev/noctalia";
       inputs.nixpkgs.follows = "nixpkgs";
      };
+  noctalia-plugins = {
+  url = "github:noctalia-dev/official-plugins";
+  flake = false;
+};
+
 /* 
     inir = {
       url                    = "github:snowarch/inir";

@@ -20,7 +20,7 @@
     libx11
   ];
 
-
+ 
 
   hardware.graphics = {
     enable = true;
