@@ -4,9 +4,11 @@
 
   programs.umbriel = {
     enable = true;
+
     settings = {
       general.autostart = [ "noctalia" ];
       input.keyboard.layout = "us";
+      
       keybinds = {
         "Mod+T" = "spawn kitty";
         "Mod+Q" = "window-close";

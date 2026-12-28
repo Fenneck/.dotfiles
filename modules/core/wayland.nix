@@ -9,6 +9,7 @@
  services.displayManager.defaultSession = lib.mkForce "niri";
  services.displayManager.sddm.enable = false;
  
+ 
   xdg.portal = {
     enable = true;
     xdgOpenUsePortal = true;

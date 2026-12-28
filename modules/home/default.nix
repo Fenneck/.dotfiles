@@ -2,7 +2,7 @@
 {
   imports = [
     ./ghostty
-   # ./window-managers
+    #./window-managers
     ./nix-search
   #  ./waybar
     #./p10k
@@ -30,6 +30,7 @@
     ./Noctulia.nix
     ./pengvin.nix
     ./radicle.nix
+    ./Umbriel.nix
   ];
 
     /*
