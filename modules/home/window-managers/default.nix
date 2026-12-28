@@ -1,8 +1,8 @@
 { ... }:
 {
   imports = [
-    #./hyprland
+    ./hyprland
     #./niri
-    ./Umbriel.nix
+
   ];
 }

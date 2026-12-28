@@ -5,7 +5,14 @@
   ];
 
   programs = {
-    hyprland.enable = false; 
+    hyprland = {
+      enable = true;
+      package = inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.hyprland;
+      # make sure to also set the portal package, so that they are in sync
+      portalPackage = inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.xdg-desktop-portal-hyprland;
+
+    
+    };
     niri.enable = true; 
     umbriel.enable = true;
     
@@ -13,7 +20,7 @@
  services.desktopManager.plasma6.enable = false;
  services.displayManager.defaultSession = lib.mkForce "niri";
  services.displayManager.sddm.enable = false;
- 
+
  
   xdg.portal = {
     enable = true;

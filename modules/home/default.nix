@@ -30,7 +30,6 @@
     ./Noctulia.nix
     ./pengvin.nix
     ./radicle.nix
-    ./Umbriel.nix
   ];
 
     /*

@@ -8,7 +8,8 @@
     alejandra.url = "github:kamadorueda/alejandra";
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
     pengvin.url = "git+https://iris.radicle.network/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b";   
-    
+    hyprland.url = "github:hyprwm/Hyprland";
+
     radicle.url = "github:radicle-dev/heartwood";
     umbriel.url = "github:noctalia-dev/umbriel/cachix";
      noctalia = {
@@ -75,7 +76,7 @@
               nixpkgs.config.permittedInsecurePackages = [
               "radicle-node-1.10.3"
             ];     
-       
+        
           }
 
            
