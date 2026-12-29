@@ -12,6 +12,11 @@
 
     radicle.url = "github:radicle-dev/heartwood";
 
+  hyprmod = {
+    url = "github:BlueManCZ/hyprmod";
+    inputs.nixpkgs.follows = "nixpkgs";
+  };
+
 
 /*     dms = {
       url = "github:duxlabs-dev/dux-shell/stable";
@@ -21,7 +26,7 @@
 
     
 /*     umbriel.url = "github:noctalia-dev/umbriel/cachix"; */
-/*      noctalia = {
+/*  noctalia = {
       url = "github:noctalia-dev/noctalia";
       inputs.nixpkgs.follows = "nixpkgs";
      };

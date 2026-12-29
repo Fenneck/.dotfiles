@@ -522,6 +522,26 @@
         "type": "github"
       }
     },
+    "hyprmod": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798109625,
+        "narHash": "sha256-0eesPw0K4EeasEqlYhMBk2d+vigWdzPpe6WVZfH9/CU=",
+        "owner": "BlueManCZ",
+        "repo": "hyprmod",
+        "rev": "a791fa0fa0a52e77d08c12e0828a952b54877b76",
+        "type": "github"
+      },
+      "original": {
+        "owner": "BlueManCZ",
+        "repo": "hyprmod",
+        "type": "github"
+      }
+    },
     "hyprtoolkit": {
       "inputs": {
         "aquamarine": [
@@ -722,11 +742,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1798407932,
-        "narHash": "sha256-8AWWkDQ8QgF+fVvrSvClNjS6wlQJQHpHQGw8xWsfkLs=",
+        "lastModified": 1798507521,
+        "narHash": "sha256-oRdLu0J+bz+bytVEUG1LSQCrTkI2ZQS4WBWwRWr57ok=",
         "owner": "xddxdd",
         "repo": "nix-cachyos-kernel",
-        "rev": "dc9475a13c5e6048f1aee1675ab07c5730faf1b3",
+        "rev": "70b9fba33d2b6446b918d7ab49fc9c748b35fe82",
         "type": "github"
       },
       "original": {
@@ -837,11 +857,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1798319334,
-        "narHash": "sha256-3whncYgVJ5yzKBERW7dnFlJF4hLNHFHk1kgbXEwFkIE=",
+        "lastModified": 1798441761,
+        "narHash": "sha256-2pz8kQvTJ7HhmtMgaVpMsfQajFIm8A+akvIm2o84S74=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "237243f9ec85d7912548d6419127433a1f81afc8",
+        "rev": "53b2ac5d564ce2195d3db12e8a771f0e65a00fae",
         "type": "github"
       },
       "original": {
@@ -921,11 +941,11 @@
         "nixpkgs": "nixpkgs_5"
       },
       "locked": {
-        "lastModified": 1798505145,
-        "narHash": "sha256-zZjX86aSkBpcW3zimoopD9Du7qPVESdR+SLVeohQ6Dg=",
+        "lastModified": 1798512889,
+        "narHash": "sha256-eKHTlgl3aV53WL5+QtzdzemVJozOg9pdr4DUaKqUu7c=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "ac673b26a6f6cf6d0760d00b14f52a21f302e075",
+        "rev": "98e420300326d5f7f4f1fd67d14c4707a419fb13",
         "type": "github"
       },
       "original": {
@@ -1025,6 +1045,7 @@
         "alejandra": "alejandra",
         "home-manager": "home-manager",
         "hyprland": "hyprland",
+        "hyprmod": "hyprmod",
         "inir": "inir",
         "nix-cachyos-kernel": "nix-cachyos-kernel",
         "nix-index-database": "nix-index-database",

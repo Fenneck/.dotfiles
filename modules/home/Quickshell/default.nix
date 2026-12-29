@@ -1,7 +1,7 @@
 { ... }:
 {
   imports = [
-    ./inir
-
+    ./inir.nix
+    
   ];
 }

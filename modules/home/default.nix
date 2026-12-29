@@ -4,7 +4,7 @@
     ./window-managers
     ./Quickshell
     ./ghostty
-
+    ./hyprmod.nix
     ./nix-search
  
     ./packages
