@@ -1,37 +1,35 @@
 { ... }:
 {
   imports = [
-    ./ghostty
     ./window-managers
+    ./Quickshell
+    ./ghostty
+
     ./nix-search
-  #  ./waybar
-    #./p10k
+ 
     ./packages
-    #./rofi
-   # ./scripts/scripts.nix
+ 
     ./superfile
-    # ./swaync
+ 
     ./vscode
     ./zsh
     ./bat.nix
     ./browser.nix
-   # ./btop.nix
+ 
     ./discord.nix
     ./fzf.nix
     ./git.nix
-  #  ./gnome.nix
+ 
     ./gtk.nix
     ./kitty.nix
-#    ./nemo.nix
-  #  ./waypaper.nix
+ 
     ./xdg-mimes.nix
     ./yazi.nix
     ./fluxer.nix
-  #  ./Noctulia.nix
+ 
     ./pengvin.nix
     ./radicle.nix
-  # ./caelestia.nix
-    ./dms.nix
+ 
   ];
 
     /*

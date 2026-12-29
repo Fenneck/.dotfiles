@@ -13,10 +13,10 @@
     radicle.url = "github:radicle-dev/heartwood";
 
 
-    dms = {
+/*     dms = {
       url = "github:duxlabs-dev/dux-shell/stable";
       inputs.nixpkgs.follows = "nixpkgs";
-    };
+    }; */
 
 
     
@@ -35,11 +35,11 @@
   inputs.nixpkgs.follows = "nixpkgs";
 }; */
 
-/* 
+  
     inir = {
       url                    = "github:snowarch/inir";
       inputs.nixpkgs.follows = "nixpkgs";
-    }; */
+    }; 
     
 
     home-manager = {
