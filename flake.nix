@@ -11,20 +11,29 @@
     hyprland.url = "github:hyprwm/Hyprland";
 
     radicle.url = "github:radicle-dev/heartwood";
-    umbriel.url = "github:noctalia-dev/umbriel/cachix";
-     noctalia = {
+
+
+    dms = {
+      url = "github:duxlabs-dev/dux-shell/stable";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+
+    
+/*     umbriel.url = "github:noctalia-dev/umbriel/cachix"; */
+/*      noctalia = {
       url = "github:noctalia-dev/noctalia";
       inputs.nixpkgs.follows = "nixpkgs";
      };
   noctalia-plugins = {
   url = "github:noctalia-dev/official-plugins";
   flake = false;
-};
+}; */
 
-caelestia-shell = {
-  url = "github:caelestia-dots/shell";
+/* caelestia-shell = {
+  url                    = "github:caelestia-dots/shell";
   inputs.nixpkgs.follows = "nixpkgs";
-};
+}; */
 
 /* 
     inir = {

@@ -1,9 +1,9 @@
 { pkgs,lib,inputs, ... }:
 {
-   imports = [
+/*    imports = [
     inputs.umbriel.nixosModules.default
   ];
-
+ */
   programs = {
     hyprland = {
       enable = true;
@@ -14,7 +14,7 @@
     
     };
     niri.enable = true; 
-    umbriel.enable = true;
+    # umbriel.enable = true;
     
   };
  services.desktopManager.plasma6.enable = false;
