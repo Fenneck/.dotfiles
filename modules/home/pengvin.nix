@@ -1,10 +1,11 @@
 { pkgs, inputs, ... }:
 
-# This is a prime example of an application that isn't in nixpkgs,
-# but still needs a desktop launcher.
+ 
 let
-  pengvin = inputs.pengvin.packages.${pkgs.stdenv.hostPlatform.system}.default;
-
+  pengvin = inputs.pengvin.packages.${pkgs.stdenv.hostPlatform.system}.default.overrideAttrs (old: {
+  dontCargoUseSystemLibs = true;
+});
+ 
 in
 {
 

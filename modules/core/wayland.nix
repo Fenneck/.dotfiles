@@ -13,12 +13,12 @@
 
     
     };
-    niri.enable = true; 
+    #niri.enable = true; 
     # umbriel.enable = true;
     
   };
  services.desktopManager.plasma6.enable = false;
- services.displayManager.defaultSession = lib.mkForce "niri";
+ services.displayManager.defaultSession = lib.mkForce "hyprland";
  services.displayManager.sddm.enable = false;
 
  

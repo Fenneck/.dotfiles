@@ -22,11 +22,11 @@
  
     ./gtk.nix
     ./kitty.nix
- 
+  
     ./xdg-mimes.nix
     ./yazi.nix
     ./fluxer.nix
- 
+ ./inir.nix
     ./pengvin.nix
     ./radicle.nix
  

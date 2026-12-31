@@ -1,6 +1,6 @@
 { ... }:
 {
   imports = [
-    ./Niri.nix
+   # ./Niri.nix
   ];
 }

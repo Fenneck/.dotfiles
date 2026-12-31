@@ -12,33 +12,10 @@
 
     radicle.url = "github:radicle-dev/heartwood";
 
-  hyprmod = {
-    url = "github:BlueManCZ/hyprmod";
-    inputs.nixpkgs.follows = "nixpkgs";
-  };
-
-
-/*     dms = {
-      url = "github:duxlabs-dev/dux-shell/stable";
+    hyprmod = {
+      url = "github:BlueManCZ/hyprmod";
       inputs.nixpkgs.follows = "nixpkgs";
-    }; */
-
-
-    
-/*     umbriel.url = "github:noctalia-dev/umbriel/cachix"; */
-/*  noctalia = {
-      url = "github:noctalia-dev/noctalia";
-      inputs.nixpkgs.follows = "nixpkgs";
-     };
-  noctalia-plugins = {
-  url = "github:noctalia-dev/official-plugins";
-  flake = false;
-}; */
-
-/* caelestia-shell = {
-  url                    = "github:caelestia-dots/shell";
-  inputs.nixpkgs.follows = "nixpkgs";
-}; */
+    };
 
   
     inir = {
@@ -75,38 +52,33 @@
       pkgs = import nixpkgs {
         inherit system;
         config.allowUnfree = true;
-
       };
-   in {
+
+  in {
       nixosConfigurations = {
         "${host}" = nixpkgs.lib.nixosSystem rec {
            specialArgs = {
-          inherit system;
-          inherit inputs;
-          inherit username;
-          inherit host;
+            inherit system;
+            inherit inputs;
+            inherit username;
+            inherit host;
           };
           modules = [
           {
             nixpkgs.overlays = [
               inputs.nix-cachyos-kernel.overlays.pinned
             ];
-   
+
               nixpkgs.config.permittedInsecurePackages = [
-              "radicle-node-1.10.3"
+              "radicle-node-1.11.0"
             ];     
         
           }
 
-           
             ./hosts/${host}/default.nix
             ./modules/core/program.nix 
             ./modules/home/ly.nix #Note ly.nix need to be in user level to being able to compile.
-          # ./modules/home/iNiR.nix
-          
-        #   inputs.inir.nixosModules.default
-          
-
+            inputs.inir.nixosModules.default
             inputs.home-manager.nixosModules.home-manager
             {
 
@@ -124,16 +96,13 @@
                   home.homeDirectory = lib.mkForce "/home/${username}";
                   home.stateVersion = "26.11";
                   imports = [
-                   
                     ./modules/home/default.nix
                   ];
                 };
             }
           ];
-
       };
     };
-
     # Code formatter
     formatter.x86_64-linux = alejandra.defaultPackage.x86_64-linux;
   };

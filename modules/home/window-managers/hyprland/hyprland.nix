@@ -1,16 +1,16 @@
 {pkgs,inputs,...} : {
  wayland.windowManager.hyprland = {
   enable = true;
-  systemd.enable = false;
+  systemd.enable = true;
   systemd.variables = ["--all"];
   package = null;
   portalPackage = null;
   configType = "lua";
-  settings = {};
+  settings.exec-once = [];
   extraConfig = ''
 
   hl.bind("SUPER_L + T", hl.dsp.exec_cmd("kitty"));
-  
+  hl.bind("SUPER + F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))   
   
   hl.bind("SUPER + left", hl.dsp.focus({ direction = "left" }))
   hl.bind("SUPER + right", hl.dsp.focus({ direction = "right" }))
@@ -26,6 +26,6 @@
   '';
 
 };
-
+ 
 
 }

@@ -13,7 +13,7 @@
    };
     defaultUserShell = pkgs.zsh;
   };
-
+ 
   environment.shells = with pkgs; [zsh];
   environment.systemPackages = with pkgs; [lsd fzf git];
   programs = {
