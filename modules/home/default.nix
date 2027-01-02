@@ -14,7 +14,7 @@
     ./vscode
     ./zsh
     ./bat.nix
-    ./browser.nix
+  
  
     ./discord.nix
     ./fzf.nix
@@ -29,6 +29,7 @@
     ./inir.nix
     ./pengvin.nix
     ./radicle.nix
+    ./flatpak.nix
  
   ];
 

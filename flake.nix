@@ -17,7 +17,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-  
+    nix-flatpak.url = "github:gmodena/nix-flatpak";
     inir = {
       url                    = "github:snowarch/inir";
       inputs.nixpkgs.follows = "nixpkgs";
