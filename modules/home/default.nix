@@ -26,7 +26,7 @@
     ./xdg-mimes.nix
     ./yazi.nix
     ./fluxer.nix
- ./inir.nix
+    ./inir.nix
     ./pengvin.nix
     ./radicle.nix
  

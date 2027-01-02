@@ -2,14 +2,41 @@
  wayland.windowManager.hyprland = {
   enable = true;
   systemd.enable = true;
+  
   systemd.variables = ["--all"];
   package = null;
   portalPackage = null;
   configType = "lua";
-  settings.exec-once = [];
+  settings = {
+    exec-once = ["hyprctl setcursor graphite-light 24 &"];
+        decoration = {
+        dim_around = 0.5;
+        dim_inactive = true;
+        dim_strength = 0.3;
+        inactive_opacity = 1.0;
+        rounding = 12;
+        shadow = {
+            offset = "0 6";
+            range = 30;
+            render_power = 3;
+            scale = 0.95;
+        };
+    };
+    general = {
+        border_size = 1;
+        col = {
+            active_border = "0xffffffff";
+            inactive_border = "0xff9a9996";
+        };
+        extend_border_grab_area = 15;
+        gaps_in = 5;
+        gaps_out = 20;
+        layout = "dwindle";
+    };
+  };
   extraConfig = ''
 
-  hl.bind("SUPER_L + T", hl.dsp.exec_cmd("kitty"));
+  hl.bind("SUPER_L + K", hl.dsp.exec_cmd("kitty"));
   hl.bind("SUPER + F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))   
   
   hl.bind("SUPER + left", hl.dsp.focus({ direction = "left" }))

@@ -1,0 +1,32 @@
+[0;1;34m# /home/fenneck/.config/systemd/user/inir.service -> ]8;;file://default/nix/store/n0nh03csyb1m0zdqccy8c513gi2v779x-inir.service/inir.service\/nix/store/n0nh03csyb1m0zdqccy8c513gi2v779x-inir.service/inir.service]8;;\[0m
+[0;1;36m[Install][0m
+[0;1;32mWantedBy=[0mniri.service
+
+[0;1;36m[Service][0m
+[0;1;32mBusName=[0morg.kde.StatusNotifierWatcher
+[0;1;32mEnvironment=[0mQS_DISABLE_CRASH_HANDLER=1
+[0;1;32mEnvironment=[0mQT_LOGGING_RULES=quickshell.dbus.properties=false;quickshell.dbus.objectmanager.warning=false;qt.qml.settings.warning=false;qt.core.qsettings.warning=false;kf.xmlgui=false;kf.coreaddons=false;kf.config.core=false;kf.iconthemes=false;qt.qpa.wayland.textinput.warning=false
+[0;1;32mEnvironment=[0mQT_SCALE_FACTOR=1
+[0;1;32mEnvironment=[0mQT_SCALE_FACTOR_ROUNDING_POLICY=RoundPreferFloor
+[0;1;32mExecStart=[0m/nix/store/697ps7yxwfa1a7fj8hs2ykjy30s5zvix-inir-3.3.5/bin/inir run --session
+[0;1;32mExecStopPost=[0m-/nix/store/697ps7yxwfa1a7fj8hs2ykjy30s5zvix-inir-3.3.5/bin/inir cleanup-orphans
+[0;1;32mIOSchedulingPriority=[0m2
+[0;1;32mKillMode=[0mprocess
+[0;1;32mKillSignal=[0mSIGTERM
+[0;1;32mLimitCORE=[0m0
+[0;1;32mLimitNOFILE=[0m65536
+[0;1;32mRestart=[0mon-failure
+[0;1;32mRestartSec=[0m5
+[0;1;32mSuccessExitStatus=[0m143
+[0;1;32mTimeoutStartSec=[0m300
+[0;1;32mTimeoutStopFailureMode=[0mabort
+[0;1;32mTimeoutStopSec=[0m6
+[0;1;32mType=[0mdbus
+
+[0;1;36m[Unit][0m
+[0;1;32mAfter=[0mniri.service
+[0;1;32mBefore=[0mxdg-desktop-autostart.target
+[0;1;32mDescription=[0miNiR shell
+[0;1;32mPartOf=[0mniri.service
+[0;1;32mStartLimitBurst=[0m3
+[0;1;32mStartLimitIntervalSec=[0m30

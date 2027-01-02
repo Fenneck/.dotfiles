@@ -70,7 +70,7 @@
             ];
 
               nixpkgs.config.permittedInsecurePackages = [
-              "radicle-node-1.11.0"
+              "radicle-node-1.12.0"
             ];     
         
           }
